@@ -1,0 +1,5 @@
+/* ════════════════════════════════════════════════════════════
+   print.css — print styles (original inline rule, unchanged)
+   ════════════════════════════════════════════════════════════ */
+
+@media print{.toolbar,.mode-bar,.btn{display:none!important}}

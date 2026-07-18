@@ -1,0 +1,48 @@
+/* ════════════════════════════════════════════════════════════
+   modal.css — modal, spinner, toast
+   ════════════════════════════════════════════════════════════ */
+
+/* F Status Modal */
+#fModal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:9999;align-items:center;justify-content:center}
+#fModal.active{display:flex}
+#fModal .box{background:#fff;border-radius:12px;padding:28px 32px;max-width:360px;width:90%;text-align:center;box-shadow:0 8px 32px rgba(0,0,0,.2)}
+#fModal .box h3{font-size:22px;margin-bottom:8px}
+#fModal .box p{font-size:13px;color:#555;margin-bottom:20px}
+#fModal .btns{display:flex;gap:10px;justify-content:center}
+#fModal .btns button{padding:9px 24px;border-radius:8px;font-size:13px;font-weight:600;cursor:pointer;border:none}
+#fModal .yes{background:#dc2626;color:#fff}
+#fModal .no{background:#e5e7eb;color:#374151}
+
+/* Spinner */
+#spinnerOverlay{
+  display:none;position:fixed;inset:0;background:rgba(255,255,255,.55);
+  z-index:9000;align-items:center;justify-content:center
+}
+#spinnerOverlay.active{display:flex}
+.spinner{width:38px;height:38px;border:4px solid #d0d7e2;
+  border-top-color:#1a3a5c;border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Toast */
+#toastContainer{
+  position:fixed;bottom:24px;right:24px;z-index:9100;
+  display:flex;flex-direction:column;gap:8px;pointer-events:none
+}
+.toast{
+  padding:9px 16px;border-radius:7px;font-size:12px;font-weight:500;
+  color:#fff;opacity:0;transform:translateY(8px);
+  transition:opacity .25s,transform .25s;pointer-events:none;
+  max-width:320px;box-shadow:0 2px 8px rgba(0,0,0,.18)
+}
+.toast.show{opacity:1;transform:translateY(0)}
+.toast.success{background:#166534}
+.toast.error{background:#991b1b}
+.toast.info{background:#1a3a5c}
+
+/* Saving indicator dot */
+#savingDot{
+  display:none;width:8px;height:8px;border-radius:50%;
+  background:#d97706;margin-left:6px;animation:pulse 1s infinite
+}
+#savingDot.active{display:inline-block}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}

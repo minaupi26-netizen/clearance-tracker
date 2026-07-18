@@ -1,0 +1,32 @@
+/* ════════════════════════════════════════════════════════════
+   style.css — Typography, Colors, Variables, Generic styling
+   ════════════════════════════════════════════════════════════ */
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',Tahoma,sans-serif;background:#f4f6f9;color:#222;font-size:13px}
+
+.badge{display:inline-block;font-size:10px;font-weight:600;padding:2px 7px;border-radius:99px;white-space:nowrap}
+.bank-QNB{background:#dbeafe;color:#1e40af}
+.bank-NBE{background:#dcfce7;color:#166534}
+.bank-ATJ{background:#fef9c3;color:#854d0e}
+.s-W{background:#dbeafe;color:#1e40af}
+.s-F{background:#fef3c7;color:#92400e}
+.s-H{background:#ffe4e6;color:#9f1239}
+.s-C{background:#d1fae5;color:#065f46}
+.s-WO{background:#e0e7ff;color:#3730a3}
+.s-B{background:#fef9c3;color:#854d0e}
+.s-O{background:#dcfce7;color:#166534}
+.s-SW{background:#fef9c3;color:#854d0e}
+.s-SB{background:#f3e8ff;color:#6b21a8}
+.s-SO{background:#fee2e2;color:#991b1b}
+.s-N{background:#f1f5f9;color:#475569}
+.c-RELAN{background:#e0f2fe;color:#0369a1}
+.c-MAHABA{background:#fce7f3;color:#9d174d}
+.c-BADRY{background:#f0fdf4;color:#166534}
+
+.days-ok{color:#16a34a;font-weight:600}
+.days-warn{color:#d97706;font-weight:600}
+.days-danger{color:#dc2626;font-weight:600}
+.days-neg{color:#94a3b8}
+
+.btn[disabled]{opacity:.5;cursor:not-allowed}

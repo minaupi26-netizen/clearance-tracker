@@ -1,0 +1,15 @@
+/* ════════════════════════════════════════════════════════════
+   responsive.css — media queries
+   ════════════════════════════════════════════════════════════ */
+
+@media (max-width: 900px) {
+  .summary{grid-template-columns:repeat(2,1fr)}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .toolbar input{min-width:0}
+}
+
+@media (max-width: 600px) {
+  .summary{grid-template-columns:1fr}
+  .header{flex-wrap:wrap}
+  table{font-size:11px}
+}

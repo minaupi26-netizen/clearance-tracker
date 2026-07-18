@@ -1,0 +1,25 @@
+/* ════════════════════════════════════════════════════════════
+   layout.css — body, wrapper, header, footer, grid
+   ════════════════════════════════════════════════════════════ */
+
+.header{background:#1a3a5c;color:#fff;padding:14px 24px;display:flex;align-items:center;gap:12px}
+.header h1{font-size:18px;font-weight:600;letter-spacing:.5px}
+.header span{font-size:12px;opacity:.7;margin-left:auto}
+
+.wrap{padding:16px 20px}
+
+.summary{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px}
+.card{background:#fff;border-radius:8px;padding:12px 14px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+.card-label{font-size:11px;color:#888;margin-bottom:4px}
+.card-val{font-size:20px;font-weight:600;color:#1a3a5c}
+.card-sub{font-size:11px;color:#aaa;margin-top:2px}
+
+.mode-bar{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.mode-badge{font-size:11px;padding:2px 9px;border-radius:99px;font-weight:600}
+.mode-view{background:#d4edda;color:#155724}
+.mode-edit{background:#fff3cd;color:#856404}
+.hint{font-size:11px;color:#888}
+
+#refreshInfo{font-size:10px;color:#aaa;margin-left:4px}
+
+.footer{text-align:center;padding:14px;color:#aaa;font-size:11px}
